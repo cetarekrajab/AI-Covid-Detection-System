@@ -43,7 +43,7 @@ The system uses a trained TensorFlow/Keras model and provides a simple web inter
 
 ## Project Structure
 
-```bash id="a4x9mt"
+```bash id="q8r2tw"
 AI-Covid-Detection-System/
 │
 ├── README.md
@@ -59,6 +59,7 @@ AI-Covid-Detection-System/
 │
 ├── static/
 │   ├── uploads/
+│   └── images/
 │
 ├── dataset/
 │
@@ -73,7 +74,7 @@ AI-Covid-Detection-System/
 
 2. Install required libraries:
 
-```bash id="f7q2rv"
+```bash id="m4v7zp"
 pip install flask tensorflow numpy pillow
 ```
 
@@ -81,13 +82,13 @@ pip install flask tensorflow numpy pillow
 
 4. Run:
 
-```bash id="z8m1kp"
+```bash id="n9x3ql"
 python app.py
 ```
 
 5. Open your browser and run:
 
-```bash id="v3n7ws"
+```bash id="t2k8ws"
 http://127.0.0.1:5000
 ```
 
@@ -97,7 +98,37 @@ http://127.0.0.1:5000
 
 ## Dataset
 
-The dataset was downloaded from Kaggle and used to train the pre-trained deep learning model.
+The model was trained using the COVID-19 Radiography Database, which contains chest X-ray images for:
+
+* COVID-19
+* Normal
+* Lung Opacity
+* Viral Pneumonia
+
+Dataset statistics:
+
+* 3616 COVID-19 images
+* 10,192 Normal images
+* 6012 Lung Opacity images
+* 1345 Viral Pneumonia images
+
+All images are in PNG format with a resolution of 299×299 pixels.
+
+The dataset was created by researchers from:
+
+* Qatar University
+* University of Dhaka
+* Collaborating institutions from Pakistan and Malaysia
+
+Dataset sources include:
+
+* Kaggle
+* RSNA
+* GitHub repositories
+* Medical imaging databases
+* Published research papers
+
+The dataset was used for training and testing the deep learning model for chest X-ray classification.
 
 ---
 
