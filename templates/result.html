@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            background: #2c7be5;
+            color: white;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            width: 350px;
+            margin: 50px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .green { color: green; font-weight: bold; }
+        .red { color: red; font-weight: bold; }
+        img {
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>AI Lung Diagnosis System</header>
+
+<div class="box">
+    <h2>Result</h2>
+    <p><strong>Name:</strong> {{ name }}</p>
+
+    {% if result == 'Normal' %}
+        <p class="green"><strong>Condition:</strong> {{ result }}</p>
+    {% elif result == 'COVID' %}
+        <p class="red"><strong>Condition:</strong> {{ result }}</p>
+    {% else %}
+        <p><strong>Condition:</strong> {{ result }}</p>
+    {% endif %}
+
+    <img src="/{{ img_path }}" width="250">
+    <br><br>
+    <a href="/">Go Back</a>
+</div>
+
+</body>
+</html>

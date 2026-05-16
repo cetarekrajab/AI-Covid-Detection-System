@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Lung Diagnosis</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            background: #2c7be5;
+            color: white;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            width: 320px;
+            margin: 60px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #2c7be5;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        label {
+            display: block;
+            text-align: left;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        img {
+            width: 80px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>AI Lung Diagnosis System</header>
+
+<div class="box">
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966488.png">
+
+    <h3>Chest X-ray Analysis</h3>
+
+    <form method="POST" enctype="multipart/form-data">
+        
+        <label>Enter Patient Name</label>
+        <input type="text" name="name" placeholder="e.g. John Doe" required>
+
+        <label>Upload Chest X-ray Image</label>
+        <input type="file" name="image" required>
+
+        <button type="submit">Analyze</button>
+    </form>
+</div>
+
+</body>
+</html>
