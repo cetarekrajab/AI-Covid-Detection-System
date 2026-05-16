@@ -52,7 +52,6 @@ AI-Covid-Detection-System/
 │
 ├── app.py
 ├── covid_model.h5
-├── requirements.txt
 │
 ├── templates/
 │   ├── index.html
@@ -60,7 +59,6 @@ AI-Covid-Detection-System/
 │
 ├── static/
 │   ├── uploads/
-│   └── images/
 │
 ├── dataset/
 │
